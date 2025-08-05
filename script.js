@@ -31,7 +31,7 @@ if(navigator.geolocation) {
             "lon" : position.coords.longitude
         }
 
-        const APP_ID = "Your OpenWeather.org's API APP_ID";
+        const APP_ID = "659969249da17c4b1af471b0a1bc4a25";
 
         fetch(`https://api.openweathermap.org/data/2.5/weather?appid=${APP_ID}&lat=${location.lat}&lon=${location.lon}&units=metric`)
             .then(res => res.json())
